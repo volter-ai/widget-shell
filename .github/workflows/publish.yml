@@ -51,7 +51,7 @@ jobs:
       - if: steps.check.outputs.new
         run: npm ci --ignore-scripts
       - if: steps.check.outputs.new
-        run: npm run build
+        run: npm run check
       - if: steps.check.outputs.new
         name: Publish
         env:
